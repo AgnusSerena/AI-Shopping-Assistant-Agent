@@ -6,30 +6,29 @@ The AI Shopping Assistant Agent is an automation-based AI system that helps user
 
 ## Features
 
-* AI-based product search
-* Price comparison across products
-* Product recommendations
-* Audio/file input processing
-* Automated workflows using n8n
-* API integrations
-* Structured JSON responses
+- AI-based product search
+- Price comparison across products
+- Product recommendations
+- Audio/file input processing
+- Automated workflows using n8n
+- API integrations
+- Structured JSON responses
 
 ## Tech Stack
 
-* n8n (Automation)
-* OpenAI / LLM APIs
-* Python
-* REST APIs
-* JSON
-* GitHub
-* Cloud / EC2 (Deployment)
+- n8n (Automation)
+- OpenAI / LLM APIs
+- Python
+- REST APIs
+- JSON
+- GitHub
 
 ## Project Structure
 
 ai-shopping-assistant-agent/
 │
 ├── workflow/
-│   └── shopping-agent.json
+│ └── shopping-agent.json
 ├── prompts/
 ├── screenshots/
 ├── README.md
@@ -54,17 +53,16 @@ ai-shopping-assistant-agent/
 
 ## Example Queries
 
-* "Find best headphones under 5000"
-* "Compare iPhone and Samsung phones"
-* "Recommend best laptop for programming"
+- "Find best headphones under 5000"
+- "Compare iPhone and Samsung phones"
+- "Recommend best laptop for programming"
 
 ## Future Improvements
 
-* Add database for product history
-* Add user login system
-* Add web interface
-* Add voice assistant
-* Deploy on cloud
+- Add database for product history
+- Add user login system
+- Add web interface
+- Add voice assistant
 
 ## Author
 
